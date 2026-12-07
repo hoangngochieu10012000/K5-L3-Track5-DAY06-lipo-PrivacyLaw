@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 06
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo DPIA của chúng tôi**
+- **Tên nhóm:** lipo
+- **Lớp:** Track 5
+- **Nhóm đọc chéo DPIA của chúng tôi:** 
 
 ## Thành viên
 
@@ -10,25 +10,38 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | `hoangngochieu10012000` | | | Chu trình 3 (`ngay-06/khai-quat.json`); Lab 6 DPIA Bước 1–2 (`luong-du-lieu.csv`, `muc-dich.csv`); tổng hợp `ngay-06/lab-6.md`, `TEAM.md` và chạy `python -m labkit` |
+| 2 | `buiquyanh9-ai` (quybui) | | | Chu trình 1 (`ngay-06/co-so-phap-ly.csv`, `dong-y.csv`); Lab 6 DPIA Bước 4–5 (`rui-ro.csv`); Capstone Charter (`capstone/van-hanh/charter-v0.md`) |
+| 3 | `Danh1126` | | | Chu trình 2 (`ngay-06/ban-do-muc-dich.csv`); Lab 6 DPIA Bước 3 & 6 (`dpia.md`); Capstone bản nháp DPIA (`capstone/dpia-nhap.md`) |
 
 ## Vai trong ba chu trình và Lab 6
 
-Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to đặc tả và yêu cầu, giữ giờ, đối chiếu luật trên slide), **Người chạy** (chạy script, ghi kết quả vào `ngay-06/lab-6.md`).
+Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to đặc tả và yêu cầu, giữ giờ, đối chiếu luật trên slide), **Người chạy** (chạy script, ghi kết quả vào `ngay-06/lab-6.md`). Nhóm chia file độc lập để làm song song, mỗi file chỉ 1 người sửa nhằm tránh conflict.
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · cơ sở pháp lý | | | |
-| Chu trình 2 · yêu cầu của chủ thể | | | |
-| Chu trình 3 · k-ẩn danh | | | |
-| Lab 6 | | | |
+| Chu trình 1 · cơ sở pháp lý | `buiquyanh9-ai` | `Danh1126` | `hoangngochieu10012000` |
+| Chu trình 2 · yêu cầu của chủ thể | `Danh1126` | `hoangngochieu10012000` | `buiquyanh9-ai` |
+| Chu trình 3 · k-ẩn danh | `hoangngochieu10012000` | `buiquyanh9-ai` | `Danh1126` |
+| Lab 6 | Song song theo file (`hoangngochieu10012000`: luồng & mục đích; `buiquyanh9-ai`: rủi ro & biện pháp; `Danh1126`: `dpia.md`) | Cả nhóm đọc chung đặc tả & soát chéo | `hoangngochieu10012000` (chạy `kiem_dpia.py`, tổng hợp `lab-6.md`, chạy `labkit`) |
 
 ## INDIVIDUAL
 
-Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+Mỗi bạn ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @hoangngochieu10012000
 
 - Việc đã làm:
 - Điều học được:
+
+### @buiquyanh9-ai
+
+- Việc đã làm:
+- Điều học được:
+
+### @Danh1126
+
+- Việc đã làm:
+- Điều học được:
+![alt text](image.png)
+![alt text](image-1.png)

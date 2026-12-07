@@ -36,8 +36,8 @@ Mỗi bạn ghi một việc cụ thể mình đã làm cùng một điều mìn
 
 ### @buiquyanh9-ai
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: điền 8 hoạt động H1–H8 và 4 màn hình đồng ý A–D theo znote; lập 9 rủi ro cho FaceCheck/SafeScore cùng biện pháp và owner nghiệp vụ; kế thừa Charter Ngày 2–5 từ bài nhóm đã làm và hoàn thiện mục Bảo vệ dữ liệu cá nhân cùng tính năng capstone Gợi ý điểm đến. Ước lượng điểm sau biện pháp kèm điều kiện kiểm chứng; giữ rủi ro chuyển nước ngoài ở mức 6/9; ghi nguồn để nhóm soát lại.
+- Điều học được: cùng dữ liệu nhưng khác mục đích có thể có kết luận khác nhau (H1/H5); ô bật sẵn hoặc buộc đồng ý để nhận chuyến không chứng minh đồng ý hợp lệ. Điểm sau biện pháp là dự báo có điều kiện và phải được kiểm chứng trước khi dùng để duyệt triển khai; owner chịu trách nhiệm là chức danh nghiệp vụ.
 
 ### @Danh1126
 

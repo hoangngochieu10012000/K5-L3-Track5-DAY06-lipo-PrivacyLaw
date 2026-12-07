@@ -31,8 +31,8 @@ Mỗi bạn ghi một việc cụ thể mình đã làm cùng một điều mìn
 
 ### @hoangngochieu10012000
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: Cấu hình khái quát hóa Chu trình 3 (`ngay-06/khai-quat.json`) đạt `k = 3`, `l = 1` cho bảng 12 dòng; xây dựng luồng dữ liệu (`ngay-06/luong-du-lieu.csv`) và bảng mục đích/cơ sở pháp lý (`ngay-06/muc-dich.csv`) cho DPIA FaceCheck & SafeScore; tổng hợp kết quả vào `ngay-06/lab-6.md` và chạy kiểm tra `python -m labkit`.
+- Điều học được: Đạt k-ẩn danh (`k ≥ 3`) vẫn có thể lộ thông tin nhạy cảm nếu vi phạm l-đa dạng (`l = 1`); trong DPIA cần truy đủ cả luồng phụ (sao lưu, SDK bên thứ ba) và tách riêng từng mục đích ẩn trong điều khoản nhà cung cấp để phát hiện mục đích không có cơ sở pháp lý.
 
 ### @buiquyanh9-ai
 

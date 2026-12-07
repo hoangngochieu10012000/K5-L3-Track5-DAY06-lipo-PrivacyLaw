@@ -41,7 +41,5 @@ Mỗi bạn ghi một việc cụ thể mình đã làm cùng một điều mìn
 
 ### @Danh1126
 
-- Việc đã làm:
-- Điều học được:
-![alt text](image.png)
-![alt text](image-1.png)
+- Việc đã làm: Lập bản đồ mục đích và rà soát bản sao lineage cho 8 yêu cầu chủ thể, viết báo cáo đánh giá tác động dpia.md (cần thiết, chuyển ra nước ngoài, quyền tài xế hạn 72 giờ, kết luận), và soạn bản nháp DPIA Capstone cho tính năng Gợi ý điểm đến thông minh.
+- Điều học được: Nắm được quy trình xử lý yêu cầu xóa (giữ lại hệ thống bắt buộc theo luật nhưng ngừng dùng cho mục đích khác) và các yêu cầu tuân thủ khi chuyển dữ liệu sinh trắc học/vị trí ra nước ngoài theo Luật và Nghị định.
